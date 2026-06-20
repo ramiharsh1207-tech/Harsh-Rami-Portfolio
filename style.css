@@ -85,7 +85,7 @@ body {
   position: relative;
   height: 620px;
   margin-top: 36px;
-  background: #1a1a18 url("images/hero.svg") center / cover no-repeat;
+  background: #1a1a18 url("hero.svg") center / cover no-repeat;
   border-radius: 3px;
   overflow: hidden;
 }
@@ -883,39 +883,39 @@ body {
    photo — background-size:cover keeps any aspect ratio looking right. */
 
 .work-card-image.is-keyway {
-  background: url("images/keyway.svg") center / cover no-repeat;
+  background: url("keyway.svg") center / cover no-repeat;
 }
 .work-card-image.is-scout {
-  background: url("images/scout.svg") center / cover no-repeat;
+  background: url("scout.svg") center / cover no-repeat;
 }
 
 #screen-project[data-proj="keyway"] .project-hero {
-  background: #201f1b url("images/keyway.svg") center / cover no-repeat;
+  background: #201f1b url("keyway.svg") center / cover no-repeat;
 }
 #screen-project[data-proj="scout"] .project-hero {
-  background: #1e1d1a url("images/scout.svg") center / cover no-repeat;
+  background: #1e1d1a url("scout.svg") center / cover no-repeat;
 }
 
 /* Gallery — same motif, different crops for variety */
 #screen-project[data-proj="keyway"] .gallery-main {
-  background: url("images/keyway.svg") center / cover no-repeat;
+  background: url("keyway.svg") center / cover no-repeat;
 }
 #screen-project[data-proj="scout"] .gallery-main {
-  background: url("images/scout.svg") center / cover no-repeat;
+  background: url("scout.svg") center / cover no-repeat;
 }
 #screen-project[data-proj="keyway"] .gallery-item:nth-child(2) {
-  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("images/keyway.svg");
+  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("keyway.svg");
   background-size: cover; background-position: left top; background-repeat: no-repeat;
 }
 #screen-project[data-proj="keyway"] .gallery-item:nth-child(3) {
-  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("images/keyway.svg");
+  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("keyway.svg");
   background-size: cover; background-position: right bottom; background-repeat: no-repeat;
 }
 #screen-project[data-proj="scout"] .gallery-item:nth-child(2) {
-  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("images/scout.svg");
+  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("scout.svg");
   background-size: cover; background-position: left top; background-repeat: no-repeat;
 }
 #screen-project[data-proj="scout"] .gallery-item:nth-child(3) {
-  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("images/scout.svg");
+  background: linear-gradient(rgba(17,17,15,0.45), rgba(17,17,15,0.15)), url("scout.svg");
   background-size: cover; background-position: right bottom; background-repeat: no-repeat;
 }
