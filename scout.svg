@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Feasibility Scout — land assessment">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#302e2a"/>
+      <stop offset="1" stop-color="#1e1d1a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#sbg)"/>
+
+  <!-- topographic contour lines -->
+  <g fill="none" stroke="#46433d" stroke-width="2">
+    <path d="M -40 540 C 220 470, 360 600, 600 540 S 1000 430, 1240 500"/>
+    <path d="M -40 470 C 240 400, 380 520, 600 470 S 1010 360, 1240 430"/>
+    <path d="M -40 400 C 260 340, 400 440, 600 400 S 1020 300, 1240 360"/>
+  </g>
+  <g fill="none" stroke="#56524a" stroke-width="2">
+    <path d="M -40 330 C 300 280, 420 360, 600 330 S 1030 250, 1240 300"/>
+    <path d="M 60 270 C 320 230, 440 300, 620 280 S 1000 220, 1180 250"/>
+  </g>
+  <g fill="none" stroke="#6a655b" stroke-width="2">
+    <path d="M 180 220 C 360 190, 480 250, 640 230 S 940 200, 1080 215"/>
+    <path d="M 320 180 C 440 165, 540 205, 660 195 S 860 180, 960 188"/>
+  </g>
+
+  <!-- plot boundary -->
+  <polygon points="430,300 760,250 850,470 560,560 380,470"
+           fill="#b06a3e" fill-opacity="0.06"
+           stroke="#b06a3e" stroke-width="2.5" stroke-dasharray="10 9" stroke-opacity="0.85"/>
+
+  <!-- plot corner nodes -->
+  <g fill="#1e1d1a" stroke="#b06a3e" stroke-width="2.5">
+    <circle cx="430" cy="300" r="6"/>
+    <circle cx="760" cy="250" r="6"/>
+    <circle cx="850" cy="470" r="6"/>
+    <circle cx="560" cy="560" r="6"/>
+    <circle cx="380" cy="470" r="6"/>
+  </g>
+
+  <!-- survey marker -->
+  <g stroke="#b06a3e" stroke-width="2.5" fill="none">
+    <circle cx="605" cy="395" r="26"/>
+    <line x1="605" y1="355" x2="605" y2="435"/>
+    <line x1="565" y1="395" x2="645" y2="395"/>
+  </g>
+  <circle cx="605" cy="395" r="5" fill="#b06a3e"/>
+
+  <!-- north arrow -->
+  <g stroke="#8a857b" stroke-width="2" fill="none">
+    <line x1="1080" y1="170" x2="1080" y2="110"/>
+    <path d="M 1068 128 L 1080 104 L 1092 128" fill="#8a857b" stroke="none"/>
+  </g>
+  <text x="1066" y="195" font-family="monospace" font-size="22" fill="#8a857b">N</text>
+</svg>

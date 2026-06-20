@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Meridian — ground-up development">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#3a3833"/>
+      <stop offset="1" stop-color="#1a1a18"/>
+    </linearGradient>
+    <linearGradient id="hfade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#141312" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#141312" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#hbg)"/>
+
+  <!-- faint measurement grid -->
+  <g stroke="#403d37" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="190" x2="1600" y2="190"/>
+    <line x1="0" y1="380" x2="1600" y2="380"/>
+    <line x1="0" y1="570" x2="1600" y2="570"/>
+    <line x1="400" y1="0" x2="400" y2="760"/>
+    <line x1="800" y1="0" x2="800" y2="760"/>
+    <line x1="1200" y1="0" x2="1200" y2="760"/>
+  </g>
+
+  <!-- skyline silhouettes -->
+  <g fill="#26241f" stroke="#494640" stroke-width="1.5">
+    <rect x="940" y="300" width="150" height="400"/>
+    <rect x="1090" y="210" width="180" height="490"/>
+    <rect x="1270" y="360" width="130" height="340"/>
+    <rect x="1400" y="270" width="160" height="430"/>
+  </g>
+  <!-- window hints on tallest tower -->
+  <g fill="none" stroke="#3a3832" stroke-width="1.5">
+    <line x1="1090" y1="270" x2="1270" y2="270"/><line x1="1090" y1="330" x2="1270" y2="330"/>
+    <line x1="1090" y1="390" x2="1270" y2="390"/><line x1="1090" y1="450" x2="1270" y2="450"/>
+    <line x1="1090" y1="510" x2="1270" y2="510"/><line x1="1090" y1="570" x2="1270" y2="570"/>
+    <line x1="1150" y1="210" x2="1150" y2="700"/><line x1="1210" y1="210" x2="1210" y2="700"/>
+  </g>
+  <rect x="1153" y="333" width="54" height="40" fill="#b06a3e" opacity="0.8"/>
+
+  <!-- horizon accent -->
+  <line x1="0" y1="700" x2="1600" y2="700" stroke="#b06a3e" stroke-width="2" opacity="0.55"/>
+
+  <!-- bottom fade for text legibility -->
+  <rect width="1600" height="760" fill="url(#hfade)"/>
+</svg>

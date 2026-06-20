@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Keyway — commercial development">
+  <defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34322d"/>
+      <stop offset="1" stop-color="#201f1b"/>
+    </linearGradient>
+    <linearGradient id="ktower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2a26"/>
+      <stop offset="1" stop-color="#232220"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#kbg)"/>
+
+  <!-- ground line -->
+  <line x1="0" y1="690" x2="1200" y2="690" stroke="#46433d" stroke-width="2"/>
+
+  <!-- back tower -->
+  <rect x="180" y="150" width="300" height="540" fill="url(#ktower)" stroke="#46433d" stroke-width="1.5"/>
+  <!-- front tower -->
+  <rect x="470" y="70" width="360" height="620" fill="#272622" stroke="#54514a" stroke-width="1.5"/>
+  <!-- right block -->
+  <rect x="820" y="260" width="240" height="430" fill="url(#ktower)" stroke="#46433d" stroke-width="1.5"/>
+
+  <!-- window grid: front tower -->
+  <g fill="none" stroke="#403d37" stroke-width="1.5">
+    <g>
+      <line x1="500" y1="120" x2="800" y2="120"/><line x1="500" y1="170" x2="800" y2="170"/>
+      <line x1="500" y1="220" x2="800" y2="220"/><line x1="500" y1="270" x2="800" y2="270"/>
+      <line x1="500" y1="320" x2="800" y2="320"/><line x1="500" y1="370" x2="800" y2="370"/>
+      <line x1="500" y1="420" x2="800" y2="420"/><line x1="500" y1="470" x2="800" y2="470"/>
+      <line x1="500" y1="520" x2="800" y2="520"/><line x1="500" y1="570" x2="800" y2="570"/>
+      <line x1="500" y1="620" x2="800" y2="620"/>
+    </g>
+    <g>
+      <line x1="545" y1="100" x2="545" y2="660"/><line x1="620" y1="100" x2="620" y2="660"/>
+      <line x1="695" y1="100" x2="695" y2="660"/><line x1="770" y1="100" x2="770" y2="660"/>
+    </g>
+  </g>
+
+  <!-- lit window (accent) -->
+  <rect x="623" y="223" width="69" height="44" fill="#b06a3e" opacity="0.92"/>
+  <rect x="548" y="423" width="69" height="44" fill="#b06a3e" opacity="0.28"/>
+  <rect x="698" y="523" width="69" height="44" fill="#b06a3e" opacity="0.18"/>
+
+  <!-- window grid: back tower -->
+  <g fill="none" stroke="#3a3832" stroke-width="1.5">
+    <line x1="180" y1="210" x2="480" y2="210"/><line x1="180" y1="270" x2="480" y2="270"/>
+    <line x1="180" y1="330" x2="480" y2="330"/><line x1="180" y1="390" x2="480" y2="390"/>
+    <line x1="180" y1="450" x2="480" y2="450"/><line x1="180" y1="510" x2="480" y2="510"/>
+    <line x1="180" y1="570" x2="480" y2="570"/><line x1="180" y1="630" x2="480" y2="630"/>
+    <line x1="255" y1="150" x2="255" y2="690"/><line x1="330" y1="150" x2="330" y2="690"/>
+    <line x1="405" y1="150" x2="405" y2="690"/>
+  </g>
+
+  <!-- window grid: right block -->
+  <g fill="none" stroke="#3a3832" stroke-width="1.5">
+    <line x1="820" y1="320" x2="1060" y2="320"/><line x1="820" y1="380" x2="1060" y2="380"/>
+    <line x1="820" y1="440" x2="1060" y2="440"/><line x1="820" y1="500" x2="1060" y2="500"/>
+    <line x1="820" y1="560" x2="1060" y2="560"/><line x1="820" y1="620" x2="1060" y2="620"/>
+    <line x1="900" y1="260" x2="900" y2="690"/><line x1="980" y1="260" x2="980" y2="690"/>
+  </g>
+</svg>

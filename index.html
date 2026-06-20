@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harsh Rami — Real Estate Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav">
+    <div class="nav-logo" data-nav="home">Harsh Rami</div>
+    <div class="nav-links">
+      <span class="nav-link" data-nav="home">Projects</span>
+      <span class="nav-link" data-nav="about">About</span>
+      <span class="nav-link" data-nav="contact">Contact</span>
+      <span class="nav-cta" data-nav="contact">Get in touch</span>
+    </div>
+  </nav>
+
+  <!-- ============ HOME ============ -->
+  <main id="screen-home" class="screen active">
+
+    <!-- hero -->
+    <div class="hero-wrap">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Development &amp; Investment</div>
+          <h1 class="hero-headline">A focused portfolio of ground-up development.</h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- intro / stats -->
+    <div class="intro-stats">
+      <p class="intro-text">Commercial, hospitality and land. Three disciplines, delivered end to end. We build a small number of projects and stand behind every one.</p>
+      <div class="stats">
+        <div><div class="stat-num">3</div><div class="stat-label">disciplines</div></div>
+        <div><div class="stat-num">2</div><div class="stat-label">flagship projects</div></div>
+      </div>
+    </div>
+
+    <!-- selected work -->
+    <div class="section-header">
+      <div class="section-header-inner">
+        <div class="section-title">Selected Work</div>
+        <div class="section-count">2 projects</div>
+      </div>
+    </div>
+    <div class="work-grid">
+      <div class="work-card" data-project="keyway">
+        <div class="work-card-image is-keyway"></div>
+        <div class="work-card-title-row">
+          <div class="work-card-name">Keyway</div>
+          <div class="work-card-year">2026</div>
+        </div>
+        <div class="work-card-meta">
+          <div class="work-card-type">Commercial platform</div>
+          <div class="work-card-link">View project →</div>
+        </div>
+      </div>
+      <div class="work-card" data-project="scout">
+        <div class="work-card-image is-scout"></div>
+        <div class="work-card-title-row">
+          <div class="work-card-name">Feasibility Scout</div>
+          <div class="work-card-year">2026</div>
+        </div>
+        <div class="work-card-meta">
+          <div class="work-card-type">Land &amp; development tooling</div>
+          <div class="work-card-link">View project →</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- approach -->
+    <div class="approach">
+      <div class="approach-eyebrow">Approach</div>
+      <h2 class="approach-headline">We control every stage, from the first acquisition to the finished building.</h2>
+      <div class="approach-grid">
+        <div class="approach-item">
+          <div class="approach-num">01</div>
+          <div class="approach-name">Acquire</div>
+          <p class="approach-desc">We source and underwrite sites where we see room to add real, lasting value.</p>
+        </div>
+        <div class="approach-item">
+          <div class="approach-num">02</div>
+          <div class="approach-name">Design</div>
+          <p class="approach-desc">We shape each scheme around how it will actually be used, then detail it properly.</p>
+        </div>
+        <div class="approach-item">
+          <div class="approach-num">03</div>
+          <div class="approach-name">Deliver</div>
+          <p class="approach-desc">We see the build through to completion and stand behind the result.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- disciplines -->
+    <div class="disciplines">
+      <div class="disciplines-header">
+        <div class="section-title">Disciplines</div>
+      </div>
+      <div class="discipline-list">
+        <div class="discipline-item">
+          <div class="discipline-num">01</div>
+          <div class="discipline-name">Commercial &amp; Office</div>
+          <div class="discipline-desc">Workspace and mixed commercial assets built for long-term tenancy.</div>
+        </div>
+        <div class="discipline-item">
+          <div class="discipline-num">02</div>
+          <div class="discipline-name">Hospitality</div>
+          <div class="discipline-desc">Places designed around the guest, from arrival to the smallest detail.</div>
+        </div>
+        <div class="discipline-item">
+          <div class="discipline-num">03</div>
+          <div class="discipline-name">Land &amp; Development</div>
+          <div class="discipline-desc">Site assessment and ground-up schemes, tested before capital is committed.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA band -->
+    <div class="cta-band">
+      <div class="cta-headline">Have a site or a scheme in mind?</div>
+      <div class="cta-btn" data-nav="contact">Start a conversation →</div>
+    </div>
+
+  </main>
+
+  <!-- ============ PROJECT DETAIL ============ -->
+  <main id="screen-project" class="screen">
+    <div class="project-wrap">
+      <div class="project-back" data-nav="home">← Back to projects</div>
+
+      <div class="project-header">
+        <div>
+          <div class="project-eyebrow" id="proj-discipline">Commercial</div>
+          <div class="project-name" id="proj-name">Keyway</div>
+        </div>
+        <a id="proj-url" href="#" target="_blank" rel="noopener" class="project-live-btn">Visit live site ↗</a>
+      </div>
+
+      <!-- hero image -->
+      <div class="project-hero"></div>
+
+      <!-- overview + spec -->
+      <div class="project-overview-wrap">
+        <div class="project-overview">
+          <div class="project-overview-label">Overview</div>
+          <p class="project-summary" id="proj-summary"></p>
+          <p class="project-body" id="proj-body"></p>
+        </div>
+        <div class="project-specs">
+          <div class="project-spec-row"><span class="project-spec-key">Discipline</span><span class="project-spec-val" id="proj-spec-discipline"></span></div>
+          <div class="project-spec-row"><span class="project-spec-key">Program</span><span class="project-spec-val">NYU Schack Institute of Real Estate</span></div>
+          <div class="project-spec-row"><span class="project-spec-key">Year</span><span class="project-spec-val" id="proj-spec-year"></span></div>
+          <div class="project-spec-row"><span class="project-spec-key">Scope</span><span class="project-spec-val" id="proj-spec-scope"></span></div>
+          <div class="project-spec-row"><span class="project-spec-key">Status</span><span class="project-spec-val is-accent" id="proj-spec-status"></span></div>
+        </div>
+      </div>
+
+      <!-- gallery -->
+      <div class="project-gallery">
+        <div class="gallery-main"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+      </div>
+
+      <!-- next project -->
+      <div class="project-next" id="proj-next">
+        <div>
+          <div class="project-next-label">Next project</div>
+          <div class="project-next-name" id="proj-next-name"></div>
+        </div>
+        <div class="project-next-arrow">→</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ ABOUT ============ -->
+  <main id="screen-about" class="screen">
+    <div class="about-wrap">
+      <div class="about-eyebrow">About</div>
+      <h1 class="about-headline">A small developer that would rather build two good things than ten average ones.</h1>
+
+      <div class="about-cols">
+        <p class="about-col">We work across commercial, hospitality and land, taking each project from acquisition through design and delivery. Keeping the portfolio deliberately small lets us stay close to every decision and accountable for every result.</p>
+        <p class="about-col">Our work increasingly pairs physical development with the tools that de-risk it — testing sites and schemes before capital is committed, so what we build stands up commercially as well as architecturally.</p>
+      </div>
+
+      <div class="about-values">
+        <div class="about-value">
+          <div class="about-value-name">Conviction</div>
+          <p class="about-value-desc">We only take on what we believe in, and we put our name to all of it.</p>
+        </div>
+        <div class="about-value">
+          <div class="about-value-name">Control</div>
+          <p class="about-value-desc">One team across the whole process, from first underwrite to handover.</p>
+        </div>
+        <div class="about-value">
+          <div class="about-value-name">Rigour</div>
+          <p class="about-value-desc">Every site and scheme is pressure-tested before a spade goes in the ground.</p>
+        </div>
+      </div>
+
+      <div class="about-cta" data-nav="contact">
+        <div class="about-cta-text">Work with us →</div>
+        <div class="about-cta-label">Get in touch</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ CONTACT ============ -->
+  <main id="screen-contact" class="screen">
+    <div class="contact-wrap">
+      <div class="contact-eyebrow">Contact</div>
+      <h1 class="contact-headline">Let's talk about your site.</h1>
+
+      <div class="contact-layout">
+        <!-- form -->
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-name">Name</label>
+              <input id="f-name" class="form-input" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-email">Email</label>
+              <input id="f-email" class="form-input" type="email" placeholder="you@email.com" />
+            </div>
+          </div>
+          <div class="form-message">
+            <label class="form-label" for="f-message">About the project</label>
+            <textarea id="f-message" class="form-textarea" placeholder="Tell us about the site or scheme" rows="4"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send enquiry →</button>
+        </form>
+        <!-- details -->
+        <div class="contact-details">
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-email">ramiharsh1207@gmail.com</div>
+          <div class="contact-detail-label">LinkedIn</div>
+          <a href="https://www.linkedin.com/in/harshrami-nyu" target="_blank" rel="noopener" class="contact-social">in/harshrami-nyu ↗</a>
+          <div class="contact-detail-label">Live projects</div>
+          <a href="https://keyway-app-smoky.vercel.app" target="_blank" rel="noopener" class="contact-project-link">Keyway ↗</a>
+          <a href="https://scout-web-orpin.vercel.app" target="_blank" rel="noopener" class="contact-project-link">Feasibility Scout ↗</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-logo">Harsh Rami</div>
+    <div class="footer-links">
+      <span class="footer-link" data-nav="home">Projects</span>
+      <span class="footer-link" data-nav="about">About</span>
+      <span class="footer-link" data-nav="contact">Contact</span>
+    </div>
+    <div class="footer-copy">© 2026 Harsh Rami</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
